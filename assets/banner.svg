@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Dathrao Busavaly (Aniketh) — Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0D0C" />
+      <stop offset="55%" stop-color="#141210" />
+      <stop offset="100%" stop-color="#111013" />
+    </linearGradient>
+
+    <radialGradient id="ambient-glow" cx="78%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#7C92E8" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#7C92E8" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#7C92E8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C92E8" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#7C92E8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#7C92E8" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2A2622" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="280" rx="10" fill="url(#bg-grad)" />
+  <rect width="1200" height="280" rx="10" fill="url(#grid)" />
+  <rect width="1200" height="280" rx="10" fill="url(#ambient-glow)" />
+
+  <!-- Outer Precision Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="9.5" fill="none" stroke="#2A2622" stroke-width="1.5" />
+
+  <!-- Corner Reticles -->
+  <g stroke="#7C92E8" stroke-width="1.4" stroke-opacity="0.75" fill="none">
+    <path d="M 20 34 L 20 20 L 34 20" />
+    <path d="M 1166 20 L 1180 20 L 1180 34" />
+    <path d="M 20 246 L 20 260 L 34 260" />
+    <path d="M 1166 260 L 1180 260 L 1180 246" />
+  </g>
+
+  <!-- Right-side Minimal Orbital / System Geometry -->
+  <g transform="translate(990, 140)" fill="none">
+    <circle r="86" stroke="#2A2622" stroke-width="1" stroke-dasharray="3 6" />
+    <circle r="58" stroke="#7C92E8" stroke-opacity="0.28" stroke-width="1" />
+    <circle r="28" stroke="#7C92E8" stroke-opacity="0.55" stroke-width="1.2" />
+    <line x1="-108" y1="0" x2="108" y2="0" stroke="#2A2622" stroke-width="0.8" />
+    <line x1="0" y1="-102" x2="0" y2="102" stroke="#2A2622" stroke-width="0.8" />
+    <circle cx="58" cy="0" r="3.5" fill="#7C92E8" />
+    <circle cx="-20" cy="-20" r="2.5" fill="#E8E2D6" fill-opacity="0.75" />
+    <circle cx="0" cy="0" r="3" fill="#7C92E8" />
+  </g>
+
+  <!-- Top Telemetry Row -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.4">
+    <circle cx="64" cy="56" r="4" fill="#7C92E8">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="80" y="60" fill="#9C9589">SYS // ONLINE</text>
+    <text x="220" y="60" fill="#4A453E">·</text>
+    <text x="238" y="60" fill="#767066">HYDERABAD, IN</text>
+    <text x="394" y="60" fill="#4A453E">·</text>
+    <text x="412" y="60" fill="#7C92E8">CDK GLOBAL</text>
+  </g>
+
+  <!-- Main Identity -->
+  <text
+    x="60"
+    y="138"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="42"
+    font-weight="600"
+    letter-spacing="-0.6"
+    fill="#E8E2D6"
+  >Dathrao Busavaly<tspan
+      dx="18"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="14"
+      font-weight="400"
+      letter-spacing="2"
+      fill="#767066"
+    >/ ANIKETH</tspan></text>
+
+  <!-- Role Subtitle -->
+  <text
+    x="60"
+    y="174"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="16.5"
+    font-weight="400"
+    letter-spacing="0.2"
+    fill="#9C9589"
+  >
+    Full-Stack Software Engineer — web platforms, distributed systems, AI &amp; hardware.
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="60" y="204" width="660" height="1.5" fill="url(#accent-line)" />
+
+  <!-- Bottom Capabilities Bar -->
+  <text
+    x="60"
+    y="234"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="11"
+    letter-spacing="2.2"
+    fill="#767066"
+  >
+    NEXT.JS · TYPESCRIPT · SPRING BOOT · JAVA · AWS · SWIFTUI · AI ENGINEERING
+  </text>
+</svg>
